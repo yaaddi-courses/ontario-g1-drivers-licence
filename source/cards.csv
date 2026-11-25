@@ -1,6 +1,6 @@
 id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,explanation
 1,1,true_false,preview,2,Ontario licenses new drivers in three steps.,,true,,,True. This system is called graduated licensing.
-2,1,multiple_choice,main,,How many steps does graduated licensing have?,Three|Two|Five,0,,,"Graduated licensing has three steps: Class G1, Class G2, then full Class G. Two and five are wrong; rules ease at each step."
+2,1,multiple_choice,main,,How many steps does graduated licensing have?,Three|Two|Five,0,,,"Ontario licenses new drivers in three steps (graduated licensing): Class G1, Class G2, then full Class G. Two and five are wrong; rules ease at each step."
 3,1,select_blank,exercise,2,"The steps are G1, G2 and full ___.",M|G|A,1,,,The last step is full Class G.
 4,1,multiple_choice,exercise,2,Which is the first step?,G2|G|G1,2,,,Class G1 is the first step.
 5,1,true_false,exercise,2,Graduated licensing puts G2 before G1.,,false,,,"False. G1 is the first step, then G2."
@@ -10,7 +10,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 9,1,multiple_choice,exercise,2,Why is it called graduated?,Costs less|Is optional|Rules ease,2,,,"Rules ease as you move up each step. Costs less is not the reason, and the licence is compulsory, not optional."
 10,1,true_false,exercise,2,A new driver gets full privileges at once.,,false,,,False. Privileges are earned step by step.
 11,1,true_false,preview,12,A G1 driver must have an accompanying driver.,,true,,,True. G1 drivers may not drive alone.
-12,1,multiple_choice,main,,Who must sit beside a G1 driver?,Experienced driver|Any adult|A child,0,,,"G1 needs an accompanying driver (four+ years), zero blood alcohol, and time and highway limits. Any adult or a child will not do."
+12,1,multiple_choice,main,,Who must sit beside a G1 driver?,Experienced driver|Any adult|A child,0,,,"G1 needs an accompanying driver (four+ years), zero blood alcohol, and time and highway limits: no driving from midnight to 5 a.m., and no fast highways. Any adult or a child will not do."
 13,1,select_blank,exercise,12,A G1 driver's blood alcohol must be ___.,0.05|zero|0.08,1,,,G1 drivers must have zero blood alcohol.
 14,1,true_false,exercise,12,G1 drivers may drive alone.,,false,,,False. An accompanying driver must sit in the front seat.
 15,1,multiple_choice,exercise,12,Which time limits apply to G1 drivers?,Noon-1 p.m.|6-8 p.m.|Midnight-5 a.m.,2,,,"G1 drivers must not drive between midnight and 5 a.m. Noon-1 p.m. and 6-8 p.m. are allowed, with an accompanying driver on board."
@@ -18,7 +18,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 17,1,true_false,exercise,12,G1 drivers may use any highway.,,false,,,False. Fast 400-series highways (posted over 80 km/h) are off-limits.
 18,1,multiple_choice,exercise,12,Where does the accompanying driver sit?,Back seat|Front seat|Trunk,1,,,"The accompanying driver sits in the front passenger seat, beside you. A back seat or trunk does not meet the rule."
 19,1,true_false,preview,20,G2 drivers 19 and under have passenger limits.,,true,,,True. They apply between midnight and 5 a.m.
-20,1,multiple_choice,main,,What is the G2 blood alcohol limit?,0.05|0.08|Zero,2,,,"G2 drivers need zero alcohol. Drivers 19 and under may carry one passenger aged 19 or under, midnight to 5 a.m., for six months."
+20,1,multiple_choice,main,,What is the G2 blood alcohol limit?,0.05|0.08|Zero,2,,,"G2 drivers need zero alcohol. Zero blood alcohol applies to all drivers 21 and under, whatever the licence class. G2 passenger limits: drivers 19 and under may carry one passenger aged 19 or under, midnight to 5 a.m., for six months."
 21,1,true_false,exercise,20,G2 drivers may drink and drive a little.,,false,,,False. G2 drivers must have zero blood alcohol.
 22,1,select_blank,exercise,20,G2 drivers must have ___ blood alcohol.,zero|low|legal,0,,,The limit is zero.
 23,1,multiple_choice,exercise,20,Passenger limits apply between midnight and ___.,7 a.m.|5 a.m.|3 a.m.,1,,,They apply from midnight to 5 a.m.
@@ -40,7 +40,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 39,1,multiple_choice,exercise,34,Which proves your name and birth date?,Library card|Valid passport|Gym pass,1,,,A valid passport is an acceptable original document. A library card or gym pass does not prove your name and birth date.
 40,1,select_blank,exercise,34,You take ___ road tests in total.,one|three|two,2,,,One at the end of G1 and one at the end of G2.
 41,1,true_false,preview,42,New residents get sixty days to use their old licence.,,true,,,True. Some licences can also be exchanged.
-42,1,multiple_choice,main,,How long can new residents use an old licence?,60 days|30 days|One year,0,,,New residents get 60 days (a sixty-day grace period) to use their licence. 30 days and one year are wrong.
+42,1,multiple_choice,main,,How long can new residents use an old licence?,60 days|30 days|One year,0,,,New residents get 60 days (a sixty-day grace period) to use their old licence. Some licences can also be exchanged for an Ontario one (licence exchange). 30 days and one year are wrong.
 43,1,true_false,exercise,42,Some foreign licences can be exchanged for an Ontario one.,,true,,,True. Licences from some countries and provinces can be exchanged.
 44,1,select_blank,exercise,42,New residents have ___ days.,30|60|90,1,,,The grace period is sixty days.
 45,1,multiple_choice,exercise,42,What can some residents do with licences?,Sell it|Lend it|Exchange it,2,,,They can exchange it for an Ontario licence. Sell and lend are not allowed: lending a licence is illegal.
@@ -68,7 +68,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 67,2,select_blank,exercise,61,Wait ___ days after a failed test.,3|10|30,1,,,You must wait at least ten days.
 68,2,match_pairs,exercise,61,"Match each term, round 1.",Graduated licensing↔Three-step licence|Beginner driver education↔40-hour course,,,,Each term goes with its short meaning.
 69,3,true_false,preview,70,Sign shapes warn you before you read.,,true,,,True. Each shape has its own meaning.
-70,3,multiple_choice,main,,What shape is a stop sign?,Triangle|Diamond|Octagon,2,signs/stop.png,,"A stop sign is an octagon. A triangle means yield, a diamond warns of hazards, and a rectangle is a regulatory sign."
+70,3,multiple_choice,main,,What shape is a stop sign?,Triangle|Diamond|Octagon,2,signs/stop.png,,"Sign shapes warn you before you read: each shape has its own meaning. A stop sign is an octagon. A triangle means yield, a diamond warns of hazards, and a rectangle is a regulatory sign."
 71,3,true_false,exercise,70,A yield sign is a triangle.,,true,signs/yield.png,,True. A yield sign is a downward-pointing triangle.
 72,3,multiple_choice,exercise,70,What shape are most warning signs?,Diamond|Octagon|Circle,0,signs/curve_l.png,,Warning signs are usually diamond-shaped with a yellow background. Octagon is the stop sign shape; circle is not a warning shape.
 73,3,select_blank,exercise,70,Regulatory signs are usually ___ in shape.,round|rectangular|triangular,1,,,"Regulatory signs, which give rules, are usually rectangular."
@@ -78,7 +78,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 77,3,multiple_choice,exercise,70,What shape is this sign?,Rectangle|Octagon|Triangle,0,signs/speed50.png,,"A speed limit sign is rectangular. An octagon is only the stop sign, and a triangle is only the yield sign."
 78,3,select_blank,exercise,70,A yield sign is shaped like a ___.,octagon|triangle|diamond,1,,,A yield sign is a triangle.
 79,3,true_false,preview,80,Sign colours carry meaning too.,,true,,,True. Colour tells you the sign type.
-80,3,multiple_choice,main,,What colour are warning signs?,Green|Blue|Yellow,2,signs/curve_l.png,,"Yellow diamonds warn of hazards. Green guides you, blue is not a warning colour, and orange means temporary. Regulatory signs are mostly white."
+80,3,multiple_choice,main,,What colour are warning signs?,Green|Blue|Yellow,2,signs/curve_l.png,,"Sign colours carry meaning: colour tells you the sign type. Yellow diamonds warn of hazards. Green guides you, blue is not a warning colour, and orange means temporary. Regulatory signs are mostly white."
 81,3,multiple_choice,exercise,80,What colour are construction signs?,Orange|Yellow|Blue,0,signs/construction.png,,"Orange signs warn of temporary conditions such as roadwork. Yellow is for permanent warnings, and blue is not used for construction."
 82,3,true_false,exercise,80,Orange signs mean temporary conditions.,,true,signs/workers.png,,True. Orange is used for construction and other temporary hazards.
 83,3,multiple_choice,exercise,80,What colour is a stop sign?,Yellow|Red|Green,1,,,"A stop sign is red with white letters. Yellow and green are not stop sign colours: yellow is for warnings, green for guide signs."
@@ -100,19 +100,19 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 99,4,multiple_choice,exercise,94,Which sign forbids stopping?,No parking|No stopping|Yield,1,signs/nostopping.png,,"A no stopping sign means you may not stop there at all. No parking allows brief stops, and yield is a triangle sign."
 100,4,true_false,exercise,94,This sign allows stopping briefly.,,false,signs/nostopping.png,,False. No stopping means you may not stop there.
 101,4,true_false,preview,102,A red circle with a bar means do not enter.,,true,,,True. Never drive in.
-102,4,multiple_choice,main,,What does this sign mean?,Yield|Stop|Do not enter,2,signs/noentry.png,,"Do not enter. Never drive past it, because you would be going the wrong way. Yield and stop are different shapes and rules."
+102,4,multiple_choice,main,,What does this sign mean?,Yield|Stop|Do not enter,2,signs/noentry.png,,"A red circle with a bar means do not enter: never drive past it, because you would be going the wrong way. It often marks the exit of a one-way street, where traffic goes only in the arrow's direction, so never back down a one-way street. Yield and stop are different shapes and rules."
 103,4,true_false,exercise,102,You may enter past this sign.,,false,signs/noentry.png,,False. Entering would put you against traffic.
-104,4,multiple_choice,exercise,102,What kind of street is this?,One-way|Two-way|Closed,0,signs/oneway.png,,"Traffic goes only in the direction of the arrow. Two-way means traffic in both directions, and closed means no traffic at all."
+104,4,multiple_choice,exercise,102,What kind of street is this?,One-way|Two-way|Closed,0,signs/oneway.png,,"Traffic goes only in the direction of the arrow on a one-way street. Two-way means traffic in both directions, and closed means no traffic at all."
 105,4,select_blank,exercise,102,An arrow sign shows ___ traffic direction.,two-way|one-way|any,1,signs/oneway.png,,A one-way sign shows the only allowed direction.
 106,4,multiple_choice,exercise,102,What does this sign warn you about?,Speed limit|Parking|Wrong way,2,signs/wrongway.png,,You are going the wrong way. Stop and turn around safely. A speed limit or parking sign would not warn you about direction.
 107,4,true_false,exercise,102,You may back down a one-way street.,,false,signs/oneway.png,,False. Travel only in the signed direction.
 108,4,multiple_choice,exercise,102,Which sign shows you entering wrongly?,Wrong way|Yield|School zone,0,,,A wrong way sign means you have entered against traffic. Yield and school zone signs warn about different things.
 109,4,true_false,preview,110,Turn signs forbid certain moves.,,true,,,True. Obey them every time.
-110,4,multiple_choice,main,,Which turn does this ban?,Right turn|Left turn|U-turn,1,signs/noleft.png,,"A red circle with a slash bans the turn shown, such as no left turn or no U-turn. Keep right signs say stay right."
+110,4,multiple_choice,main,,Which turn does this ban?,Right turn|Left turn|U-turn,1,signs/noleft.png,,"A red circle with a slash bans the turn shown, such as no left turn, no right turn, or a slashed U-shaped arrow for no U-turn. Keep right signs say stay right."
 111,4,true_false,exercise,110,This sign allows left turns.,,false,signs/noleft.png,,False. The slash means that turn is forbidden.
 112,4,multiple_choice,exercise,110,What does this sign forbid?,Left turns|Stopping here|Right turns,2,signs/noright.png,,The slashed arrow shows a right turn is banned. Left turns and stopping are not banned by this sign.
 113,4,multiple_choice,exercise,110,Which move does this ban?,U-turn|Stopping|Left turn,0,signs/nouturn.png,,You may not make a U-turn here. Stopping and a left turn are not the banned move shown.
-114,4,select_blank,exercise,110,This sign forbids ___.,parking|U-turns|passing,1,signs/nouturn.png,,A slashed U-shaped arrow forbids U-turns.
+114,4,select_blank,exercise,110,This turn sign forbids ___.,parking|U-turns|passing,1,signs/nouturn.png,,A slashed U-shaped arrow forbids U-turns.
 115,4,multiple_choice,exercise,110,What must you do at this sign?,Keep leftward|Stop|Keep right,2,signs/keepright.png,,"Keep to the right of the barrier or island. Keep left would pass on the wrong side, and stop is not what this sign asks."
 116,4,true_false,exercise,110,This sign says to pass on the left side.,,false,signs/keepright.png,,False. Keep right of the obstruction.
 117,4,true_false,preview,118,Signs you know protect you.,,true,,,True. Review the basics.
@@ -146,7 +146,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 145,5,true_false,exercise,140,"After this sign, oncoming traffic shares your road.",,true,signs/dividedends.png,,"True. The divider ends, so be alert for oncoming vehicles."
 146,5,multiple_choice,exercise,140,Which sign shows pavement narrowing?,Lane ends|Detour|Road narrows,2,signs/narrows.png,,"A road narrows sign warns the pavement gets narrower. Lane ends means one lane closes, and detour means a different route."
 147,5,true_false,preview,148,Watch for children near schools and parks.,,true,,,True. They may run into the road.
-148,5,multiple_choice,main,,What does this sign warn of?,Pedestrians|Cyclists|Animals,0,signs/pedestrians.png,,A pedestrian crossing: slow down and stop if needed. School zone and playground signs are also warnings; cyclists and animals are not shown.
+148,5,multiple_choice,main,,What does this sign warn of?,Pedestrians|Cyclists|Animals,0,signs/pedestrians.png,,"A pedestrian crossing: slow down and stop if needed. Watch for children near schools and parks; they may run into the road. School zone signs are fluorescent yellow-green, and playground signs are also warnings; cyclists and animals are not shown."
 149,5,multiple_choice,exercise,148,What does this sign mean?,Hospital|School zone|Park,1,signs/schoolzone.png,,A school zone. Watch for children and obey the lower speed. Hospital and park are not the warning this sign gives.
 150,5,true_false,exercise,148,A school zone sign is fluorescent yellow-green.,,true,signs/schoolcross.png,,True. School signs are fluorescent yellow-green.
 151,5,select_blank,exercise,148,This sign warns of a ___.,farm|hospital|playground,2,signs/playground.png,,Children may run into the road near a playground.
@@ -154,9 +154,9 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 153,5,true_false,exercise,148,You may ignore school signs on weekends.,,false,,,False. Always watch for children near schools.
 154,5,multiple_choice,exercise,148,What does this sign show?,School bus|Pedestrian crossover|Bus stop,1,signs/pedxover.png,,"At a pedestrian crossover, stop and yield to pedestrians. A school bus sign and a bus stop sign look different."
 155,5,true_false,preview,156,Trains cannot stop quickly.,,true,,,True. They need a very long distance.
-156,5,multiple_choice,main,,What does this sign warn of?,Intersection|Bridge|Railway crossing,2,signs/railway.png,,Advance warning: a railway crossing is ahead. Look both ways; the X-shaped sign marks the crossing. Intersection and bridge are wrong.
+156,5,multiple_choice,main,,What does this sign warn of?,Intersection|Bridge|Railway crossing,2,signs/railway.png,,Advance warning: a railway crossing is ahead. Trains cannot stop quickly and need a very long distance. Look both ways; the X-shaped sign marks the crossing. Stop at least 5 metres from the nearest rail when the signals flash. Intersection and bridge are wrong.
 157,5,true_false,exercise,156,Trains can stop quickly.,,false,,,False. A train needs a very long distance to stop.
-158,5,multiple_choice,exercise,156,What shape marks the crossing itself?,X-shaped|Octagon|Round,0,,,"The crossing sign is X-shaped, white with a red outline. An octagon is the stop sign, and a round shape is not used for crossings."
+158,5,multiple_choice,exercise,156,Which shape marks a railway crossing?,X-shaped|Octagon|Round,0,,,"The crossing sign is X-shaped, white with a red outline. An octagon is the stop sign, and a round shape is not used for crossings."
 159,5,select_blank,exercise,156,Stop at least ___ metres from the nearest rail.,2|5|15,1,,,Stop at least 5 metres from the nearest rail or gate.
 160,5,multiple_choice,exercise,156,Which sign is the advance warning?,Octagon|Triangle|Yellow diamond,2,signs/railway.png,,"The yellow diamond warns you before the crossing. An octagon means stop, and a triangle means yield."
 161,5,true_false,exercise,156,You may go around lowered gates at the crossing.,,false,,,False. Never go around or under gates.
@@ -178,13 +178,13 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 177,5,multiple_choice,exercise,172,Which road is shown?,Winding road|Divided road|Hill,0,signs/winding.png,,"Several curves in a row ahead. A divided road has a median, and a hill sign shows a grade."
 178,5,true_false,exercise,172,Yield signs are triangles.,,true,,,True. Slow down or stop if needed.
 179,6,true_false,preview,180,Orange signs warn of temporary hazards.,,true,,,True. Work zones change often.
-180,6,multiple_choice,main,,What does this sign warn of?,Road closed|Construction ahead|Detour,1,signs/construction.png,,Orange signs mean construction: slow down for workers ahead. A flagger ahead may stop you; road closed and detour are different messages.
+180,6,multiple_choice,main,,What does this sign warn of?,Road closed|Construction ahead|Detour,1,signs/construction.png,,Orange signs mean construction: slow down for workers ahead. A flagger ahead may stop you. A detour sign tells you to follow a different route; road closed is a separate message.
 181,6,true_false,exercise,180,Orange signs apply only while work continues.,,true,,,True. They mark temporary conditions.
 182,6,multiple_choice,exercise,180,Who may be ahead?,Hunters|Animals|Workers,2,signs/workers.png,,Workers are on or near the road. Slow down. Hunters and animals are not the hazard this orange sign shows.
 183,6,select_blank,exercise,180,Slow down when workers are ___.,present|absent|sleeping,0,,,Workers may be close to your lane.
 184,6,multiple_choice,exercise,180,What should you do?,Speed up|Slow down|Turn left,1,signs/flaggerauto.png,,"Slow down and prepare to stop; a flagger or temporary signal may stop you. Speed up is wrong, and turn left is not required."
 185,6,true_false,exercise,180,This orange sign shows a lower speed.,,true,signs/workspeed.png,,True. Obey the construction-zone limit.
-186,6,multiple_choice,exercise,180,What is changing ahead?,Road closed|Parking|Detour,2,signs/detourahead.png,,Be ready to follow a different route. Road closed and parking do not describe this sign.
+186,6,multiple_choice,exercise,180,What does this orange sign announce?,Road closed|Parking|Detour,2,signs/detourahead.png,,A detour: be ready to follow a different route. Road closed and parking do not describe this sign.
 187,6,true_false,preview,188,Green signs guide you to places.,,true,,,True. They give directions.
 188,6,multiple_choice,main,,What colour are guide signs?,Green|Yellow|Red,0,,,"Green guide signs, such as exit and distance signs, have white letters. Yellow is for warnings and red for stop signs."
 189,6,true_false,exercise,188,Guide signs give directions.,,true,,,True. They name places and exits.
@@ -194,7 +194,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 193,6,multiple_choice,exercise,188,Which sign names the next town?,Guide sign|Stop sign|Yield sign,0,,,"Green guide signs name destinations. A stop sign and a yield sign give rules, not destinations."
 194,6,true_false,exercise,188,Exit signs are green.,,true,,,True. Exit and direction signs are green with white letters.
 195,7,true_false,preview,196,Traffic lights control who goes.,,true,,,True. Obey them.
-196,7,multiple_choice,main,,What does a red light mean?,Slow|Stop|Go,1,diagrams/light_red.png,,Red means stop; slow is not enough. Right turns are allowed after stopping unless signed. Yellow: prepare to stop. Green: go carefully.
+196,7,multiple_choice,main,,What does a red light mean?,Slow|Stop|Go,1,diagrams/light_red.png,,Traffic lights control who goes. Red means stop; slow is not enough. Right turns are allowed after stopping unless signed. Yellow: prepare to stop. Green: go carefully.
 197,7,multiple_choice,exercise,196,What does a green light mean?,Stop|Speed up|Go carefully,2,diagrams/light_green.png,,"Proceed with care, yielding to traffic and pedestrians in the intersection. Stop and speed up are wrong for a green light."
 198,7,true_false,exercise,196,Yellow means speed up.,,false,diagrams/light_yellow.png,,False. Yellow means red is coming; stop if you can do so safely.
 199,7,select_blank,exercise,196,Yellow means the light is about to turn ___.,red|green|blue,0,diagrams/light_yellow.png,,Stop if you can safely; otherwise proceed with caution.
@@ -202,7 +202,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 201,7,multiple_choice,exercise,196,Which light means get ready to stop?,Green light|Red|Yellow,2,,,"Yellow means red is about to appear. Green means go, and red means stop now."
 202,7,true_false,exercise,196,"After stopping at red, a right turn may be allowed.",,true,,,"True. Unless a sign forbids it, you may turn right after stopping and yielding."
 203,7,true_false,preview,204,Flashing lights need extra care.,,true,,,True. Their meanings differ from steady lights.
-204,7,multiple_choice,main,,What does a flashing red light mean?,Stop first|Slow down|Go,0,diagrams/light_flash_red.png,,"Flashing red: stop, then go when safe. Slow down is the flashing yellow rule; a green arrow lets you turn. Go alone ignores the red."
+204,7,multiple_choice,main,,What does a flashing red light mean?,Stop first|Slow down|Go,0,diagrams/light_flash_red.png,,"Flashing lights need extra care, because their meanings differ from steady lights. Flashing red: stop, then go when safe. Slow down is the flashing yellow rule; a green arrow lets you turn; a yellow arrow means do not start your turn; a flashing green is an advance green that lets you turn left or go straight. If the lights are out, treat it as an all-way stop. Go alone ignores the red."
 205,7,true_false,exercise,204,Flashing yellow means proceed with caution.,,true,diagrams/light_flash_yellow.png,,True. Slow down and watch for hazards.
 206,7,multiple_choice,exercise,204,What does this light mean?,Stop|Caution|Go fast,1,diagrams/light_flash_yellow.png,,"Slow down and proceed with caution. Stop is for steady red, and go fast is never allowed here."
 207,7,multiple_choice,exercise,204,What does a green arrow mean?,No turning|Stop|Turn allowed,2,diagrams/light_green_arrow.png,,You may turn in the arrow's direction; the signal protects the turn. No turning and stop are not what a green arrow means.
@@ -210,7 +210,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 209,7,select_blank,exercise,204,"Unlike a green arrow, yellow means ___ turning.",don't start|start|speed,0,diagrams/light_yellow_arrow.png,,A yellow arrow means do not start your left turn; red is coming.
 210,7,multiple_choice,exercise,204,"If the lights are out, treat it as ___.",Green|All-way stop|Yield,1,diagrams/light_out.png,,"A signal that is out works like an all-way stop. Green would let you go without stopping, and yield is not the rule."
 211,7,true_false,preview,212,Pedestrian signals protect walkers.,,true,,,True. Watch for them.
-212,7,multiple_choice,main,,What does this signal mean?,Don't walk|Stop|Walk,2,diagrams/ped_walk.png,,"A walking person means cross. An orange hand means don't walk: do not start crossing. A stop sign is for drivers, not this signal."
+212,7,multiple_choice,main,,What does this signal mean?,Don't walk|Stop|Walk,2,diagrams/ped_walk.png,,"Pedestrian signals protect walkers: a walking person means cross. An orange hand means don't walk: do not start crossing. Pedestrians may not cross on a flashing green or a left-turn arrow. A stop sign is for drivers, not this signal."
 213,7,multiple_choice,exercise,212,What does an orange hand mean?,Don't walk|Walk|Hurry,0,diagrams/ped_hand.png,,"Do not start crossing. Walk is the white walking person, and hurry is never the signal."
 214,7,true_false,exercise,212,A steady hand means finish crossing quickly.,,true,diagrams/ped_hand.png,,"True. If already crossing, finish quickly; do not start."
 215,7,select_blank,exercise,212,A flashing hand means do not ___ crossing.,finish|start|avoid,1,diagrams/ped_hand_flashing.png,,A flashing orange hand means do not start crossing.
@@ -226,12 +226,12 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 225,8,true_false,exercise,220,Bike lanes are marked by a solid white line.,,true,,,True. Do not drive in them.
 226,8,multiple_choice,exercise,220,Which line colour is on your left?,White line|Yellow|Red,1,diagrams/mark_solid_yellow.png,,"On a two-way road the centre line is yellow. White lines separate traffic going the same way, and red is not a road line."
 227,8,true_false,preview,228,Line patterns tell you whether to pass.,,true,,,True. Broken lines allow passing.
-228,8,multiple_choice,main,,A solid yellow line on your side means ___.,Pass freely|Stop|Don't pass,2,diagrams/mark_solid_yellow.png,,"A solid yellow line on your side means do not pass, not stop. Broken lines allow passing when clear. Continuity lines have wider dashes."
+228,8,multiple_choice,main,,A solid yellow line on your side means ___.,Pass freely|Stop|Don't pass,2,diagrams/mark_solid_yellow.png,,"A solid yellow line on your side means do not pass, not stop. Broken lines allow passing when clear. Continuity lines have wider dashes: on your left, your lane is ending; on your right, your lane continues."
 229,8,true_false,exercise,228,A broken yellow line allows safe passing.,,true,diagrams/mark_broken_yellow.png,,True. Pass only when it is clear.
 230,8,multiple_choice,exercise,228,What does this line mean?,Passing allowed|No passing|Stop,0,diagrams/mark_broken_yellow.png,,A broken yellow line on your side lets you pass when clear. No passing is the solid line; stop is not a line rule.
 231,8,select_blank,exercise,228,Pass only when the way is ___.,busy|clear|wet,1,,,Check for oncoming traffic before passing.
 232,8,multiple_choice,exercise,228,Which line means don't pass?,Broken yellow|Broken white|Solid yellow,2,,,A solid yellow line on your side bans passing. Broken yellow and broken white lines allow passing when clear.
-233,8,true_false,exercise,228,"Continuity lines have wider, closer dashes.",,true,,,True. They mark a lane that ends or continues.
+233,8,true_false,exercise,228,Continuity lines have wider dashes.,,true,,,True. They mark a lane that ends or continues.
 234,8,multiple_choice,exercise,228,Continuity line on your left means ___.,Lane ends|Lane continues|Stop,0,,,"A continuity line on your left means your lane is ending. Continuity lines on your right mean your lane continues, and stop is not indicated."
 235,8,true_false,preview,236,A stop line shows where to stop.,,true,,,True. Stop before it.
 236,8,multiple_choice,main,,What is a stop line?,Yellow line|White line|Red curb,1,diagrams/mark_stop_line.png,,A stop line is a single white line. A crosswalk has two; a pedestrian crossover adds X marks. Yellow line and red curb are wrong.
@@ -242,7 +242,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 241,8,true_false,exercise,236,You must yield at a pedestrian crossover.,,true,diagrams/mark_pedxover.png,,True. Stop and let pedestrians cross.
 242,8,multiple_choice,exercise,236,Which is the stop line?,Double yellow|Dashed white|Single white,2,diagrams/mark_stop_line.png,,"A single solid white line across your lane. Double yellow is a centre line, and dashed white lines separate lanes."
 243,8,true_false,preview,244,Arrows on the road tell you where to go.,,true,,,True. They show the lane direction.
-244,8,multiple_choice,main,,What does a white lane arrow show?,Direction|Parking|Speed,0,diagrams/mark_arrow.png,,Move only in the arrow's direction. Solid lines around objects guide you away from them; parking and speed are wrong.
+244,8,multiple_choice,main,,What does a white lane arrow show?,Direction|Parking|Speed,0,diagrams/mark_arrow.png,,"Lane arrows on the road tell you where to go: move only in the arrow's direction. Solid white lines around objects guide you away from them, and yellow and black markings on objects warn of a hazard. Parking and speed are wrong."
 245,8,true_false,exercise,244,A straight arrow allows left turns.,,false,diagrams/mark_arrow.png,,False. A straight arrow means go straight ahead.
 246,8,select_blank,exercise,244,Follow the arrow in your ___.,pocket|lane|trunk,1,diagrams/mark_arrow.png,,Arrows show which way traffic in that lane may go.
 247,8,select_blank,exercise,244,Solid lines around objects guide you ___.,closer|faster|away,2,,,They guide you away from the hazard.
@@ -256,7 +256,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 255,8,multiple_choice,exercise,250,A green arrow means?,No turn|Turn allowed|Stop,1,diagrams/light_green_arrow.png,,"You may turn in the arrow's direction. No turn is the opposite, and stop is not what a green arrow asks."
 256,8,true_false,exercise,250,Yellow lines separate opposite directions.,,true,diagrams/mark_double_solid.png,,True. White lines separate the same direction.
 257,9,true_false,preview,258,Everyone in the car must wear a seatbelt.,,true,,,True. The driver is responsible for checking.
-258,9,multiple_choice,main,,Who must wear a seatbelt?,Driver only|Adults only|Everyone,2,,,Check your vehicle and adjust mirrors first. Everyone must buckle up; driver only and adults only leave out passengers.
+258,9,multiple_choice,main,,Who must wear a seatbelt?,Driver only|Adults only|Everyone,2,,,"Everyone must buckle up, and the driver is responsible for checking that all passengers are belted. Check your vehicle and adjust mirrors first. Driver only and adults only leave out passengers. Airbags do not replace seatbelts: the belt holds you in place so the airbag works."
 259,9,select_blank,exercise,258,Everyone in the car must wear a ___.,seatbelt|helmet|mask,0,,,A seatbelt is required for everyone in the car.
 260,9,true_false,exercise,258,Airbags replace seatbelts.,,false,,,False. Airbags do not replace seatbelts.
 261,9,multiple_choice,exercise,258,What should you adjust before driving?,Radio|Mirrors|Clock,1,,,Adjust your mirrors so you can see around the vehicle. A radio and a clock do not affect your view of the road.
@@ -266,8 +266,8 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 265,9,true_false,preview,266,Hold the steering wheel at nine and three.,,true,,,True. Steer smoothly and precisely.
 266,9,select_blank,main,,Hold the wheel at ___ and three o'clock.,ten|nine|twelve,1,,,Hand position: nine and three o'clock. Smooth steering is precise. Set the parking brake whenever you park.
 267,9,true_false,exercise,266,Steering should be smooth and precise.,,true,,,True. Jerky steering reduces control.
-268,9,select_blank,exercise,266,Set the ___ brake when you park.,emergency|hand|parking,2,,,Always set the parking brake when you park.
-269,9,multiple_choice,exercise,266,Which hand position is correct?,Nine-three|Ten-two|One hand,0,,,The handbook recommends nine and three o'clock. Ten-two and one hand are not the recommended positions.
+268,9,select_blank,exercise,266,Set the ___ brake when you park.,foot|air|parking,2,,,Always set the parking brake when you park. The foot brake is for slowing down while you drive.
+269,9,multiple_choice,exercise,266,Which hand position is correct?,Nine-three|Twelve-six|One hand,0,,,The handbook recommends nine and three o'clock. Twelve-six and one hand give less control.
 270,9,true_false,exercise,266,Steering with one hand is best.,,false,,,False. Use both hands at nine and three.
 271,9,multiple_choice,exercise,266,When should you set the parking brake?,While driving|When parked|At lights,1,,,Set it whenever you park. While driving and at lights are wrong: the brake is for parking.
 272,9,select_blank,exercise,266,Steer ___ and precisely.,jerkily|loudly|smoothly,2,,,Steering should be smooth and precise.
@@ -286,13 +286,13 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 285,10,multiple_choice,exercise,282,When do you need more space?,Clear day|Bad weather|Empty road,1,,,Leave extra space in bad weather or behind trucks. A clear day and an empty road need only the normal gap.
 286,10,true_false,exercise,282,The two-second rule gives a minimum gap.,,true,,,"True. It is a minimum, for good conditions."
 287,10,true_false,preview,288,Your car keeps moving while you react.,,true,,,True. That adds to your stopping distance.
-288,10,select_blank,main,,___ time is how long you take to respond.,Parking|Braking|Reaction,2,,,Reaction time is how long you take to see a hazard and respond. Stopping distance is the total distance until the car stops.
+288,10,select_blank,main,,___ time is how long you take to respond.,Parking|Braking|Reaction,2,,,"Your car keeps moving while you react. Reaction time is how long you take to see a hazard and respond, and the car travels a distance during it. Stopping distance is the total distance until the car stops."
 289,10,true_false,exercise,288,Stopping distance includes distance during reaction time.,,true,,,True. The car keeps moving while you react.
 290,10,select_blank,exercise,288,Your car keeps moving during ___ time.,reaction|parking|idle,0,,,The car travels during your reaction time.
 291,10,multiple_choice,exercise,288,What is the total distance until you stop?,Reaction time|Stopping distance|Following gap,1,,,"Stopping distance is the total until you stop. Reaction time is only the delay, and following gap is the space behind the car ahead."
 292,10,true_false,exercise,288,Reaction time ends when the car stops.,,false,,,False. Reaction time ends when you respond to the hazard.
 293,11,true_false,preview,294,Right of way means who goes first.,,true,,,True. Yielding means letting others go first.
-294,11,multiple_choice,main,,What does yield mean?,Speed up|Honk|Give way,2,,,To yield means to let others go first: slow or stop. Speed up and honk do not give way; signalling does not either.
+294,11,multiple_choice,main,,What does yield mean?,Speed up|Honk|Give way,2,,,Right of way means who goes first. To yield means to let others go first: slow or stop. Speed up and honk do not give way; signalling does not either.
 295,11,true_false,exercise,294,Signalling gives you the right of way.,,false,,,False. Signalling does not give you right of way.
 296,11,select_blank,exercise,294,To ___ is to let others go first.,yield|speed|pass,0,,,Yielding means letting others go first.
 297,11,multiple_choice,exercise,294,At a yield sign you should ___.,Accelerate|Slow down|Honk,1,,,Slow down or stop if needed and let others go. Accelerate and honk do the opposite.
@@ -306,7 +306,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 305,11,true_false,exercise,300,An uncontrolled intersection has no signs or lights.,,true,,,True. Use extra caution and yield to the right.
 306,11,select_blank,exercise,300,Four-way stop: first to ___ goes first.,speed|honk|stop,2,,,The first vehicle to stop goes first.
 307,11,true_false,preview,308,You may turn right on red after stopping.,,true,,,True. Unless a sign prohibits it.
-308,11,multiple_choice,main,,When may you turn right on red?,After stopping|Without stopping|Never,0,,,Right on red is legal after a full stop unless signed. Never is wrong; without stopping is illegal. Left turn on green: pedestrians first.
+308,11,multiple_choice,main,,When may you turn right on red?,After stopping|Without stopping|Never,0,,,"Right on red is legal after a full stop unless signed. Never is wrong; without stopping is illegal. Left turn on green: yield to oncoming traffic, and pedestrians go first."
 309,11,true_false,exercise,308,A sign can ban right turns on red.,,true,,,True. Obey the sign.
 310,11,select_blank,exercise,308,"Turning left on green, yield to ___ traffic.",passing|oncoming|parked,1,,,Wait for oncoming traffic to clear.
 311,11,multiple_choice,exercise,308,"When you turn across a crosswalk, who goes first?",Cars|Parked cars|Pedestrians,2,,,"Pedestrians in the crosswalk go first. Cars must wait for them, and parked cars are not moving at all."
@@ -314,7 +314,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 313,11,select_blank,exercise,308,Turn right on red only after a full ___.,stop|slowdown|signal,0,,,A complete stop is required.
 314,11,true_false,exercise,308,Pedestrians wait for turning cars.,,false,,,False. Pedestrians go first.
 315,11,true_false,preview,316,Traffic in a roundabout has the right of way.,,true,,,True. Yield before entering.
-316,11,multiple_choice,main,,Which way do you circle a roundabout?,Clockwise|Counter-clockwise|Either way,1,,,"Traffic circles counter-clockwise: yield to traffic inside. Clockwise is wrong, and either way is never allowed."
+316,11,multiple_choice,main,,Which way do you circle a roundabout?,Clockwise|Counter-clockwise|Either way,1,,,"Traffic circles counter-clockwise. Traffic in a roundabout has the right of way: yield before entering. Never change lanes inside a roundabout, and signal your exit. Clockwise is wrong, and either way is never allowed."
 317,11,true_false,exercise,316,You must yield before entering a roundabout.,,true,,,True. Traffic already inside has the right of way.
 318,11,multiple_choice,exercise,316,Who has right of way at a roundabout?,Entering traffic|Largest vehicle|Traffic inside,2,,,"Traffic already inside the roundabout does. Entering traffic must yield, and the largest vehicle has no priority."
 319,11,true_false,exercise,316,You may change lanes inside a roundabout.,,false,,,False. Never change lanes inside a roundabout.
@@ -330,7 +330,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 329,11,true_false,exercise,323,Right turn on red needs a full stop.,,true,,,"True. Stop completely, then go when clear."
 330,11,match_pairs,exercise,323,"Match each term, round 1.",Following distance↔Gap behind cars|Reaction time↔Time to respond|Stopping distance↔Distance to halt|Right of way↔Right to go first,,,,Each term goes with its short meaning.
 331,12,true_false,preview,332,Signal well before you turn.,,true,,,True. A shoulder check comes before the turn.
-332,12,multiple_choice,main,,What is a shoulder check?,Check tires|Glance behind|Honk twice,1,,,"A shoulder check is a quick look behind. Signal early; use turning lanes, with right turns in the right lane. Tires and honk are wrong."
+332,12,multiple_choice,main,,What is a shoulder check?,Check tires|Glance behind|Honk twice,1,,,"Signal early: signal well before you turn. A shoulder check is a quick look behind. Use turning lanes, with right turns in the right lane. Tires and honk are wrong."
 333,12,true_false,exercise,332,A shoulder check is a look over your shoulder.,,true,,,True. It shows what your mirrors miss.
 334,12,select_blank,exercise,332,Left turns start in the far ___ lane.,right|centre|left,2,,,Left turns start and end in the far left lane.
 335,12,multiple_choice,exercise,332,When should you signal?,Well before|At turning|Afterward,0,,,"Signal well before you turn. Signalling at the turning point is too late, and afterward is wrong."
@@ -347,12 +347,12 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 346,12,multiple_choice,main,,Where do you normally pass?,Left side|Right side|Shoulder,0,,,Pass on the left; a solid line means no passing. Return to your lane once you see the car's front. Right and shoulder are wrong.
 347,12,true_false,exercise,346,A solid line on your side forbids passing.,,true,,,True. A solid line means it is unsafe to pass.
 348,12,select_blank,exercise,346,Broken yellow line ahead: pass on the ___ side.,right|left|shoulder,1,,,Passing is normally on the left. Right and shoulder are wrong; passing on the shoulder is unsafe.
-349,12,select_blank,exercise,346,Return when you see its ___ in your mirror.,roof|plate|front,2,,,Return when you see the whole front of the passed vehicle.
+349,12,select_blank,exercise,346,Return when you see the passed car's ___.,roof|plate|front,2,,,Return when you see the whole front of the passed vehicle.
 350,12,true_false,exercise,346,You may pass on a solid yellow line.,,false,,,False. A solid yellow line on your side forbids passing.
 351,12,multiple_choice,exercise,346,Which line forbids passing?,Solid yellow|Broken yellow|Broken white,0,,,"A solid yellow line on your side means no passing. Broken yellow allows passing when clear, and broken white separates same-direction lanes."
 352,12,true_false,exercise,346,Passing normally happens on the right.,,false,,,False. Passing is normally done on the left.
 353,13,true_false,preview,354,You may not park within three metres of a hydrant.,,true,,,True. Other no-parking spots exist too.
-354,13,multiple_choice,main,,How far from a hydrant must you stay?,1 metre|3 metres|10 metres,1,,,"Do not park near hydrants, near crosswalks, or near railway crossings. Hydrants need 3 metres: one metre is too close, ten too far."
+354,13,multiple_choice,main,,How far from a hydrant must you stay?,1 metre|3 metres|10 metres,1,,,"Do not park near hydrants, crosswalks, or railway crossings. Hydrants need 3 metres clear, and a railway crossing needs 15 metres from the nearest rail. One metre is too close, ten too far."
 355,13,select_blank,exercise,354,Stay ___ metres from a hydrant.,1|10|3,2,,,Keep three metres clear of a fire hydrant.
 356,13,select_blank,exercise,354,Stay ___ metres from a railway crossing.,15|30|6,0,,,Stay 15 metres from the nearest rail.
 357,13,true_false,exercise,354,You may park in front of a crosswalk.,,false,,,False. Do not park where you block a crosswalk.
@@ -374,7 +374,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 373,14,multiple_choice,exercise,370,At a pedestrian crossover you must ___.,Honk|Speed up|Yield,2,,,Yield to pedestrians. Honk and speed up do not let pedestrians cross safely.
 374,14,true_false,exercise,370,A cyclist needs no space when passed.,,false,,,False. Leave at least one metre where practical.
 375,14,true_false,preview,376,Flashing red lights on a school bus mean stop.,,true,,,True. Stop in both directions unless a median separates traffic.
-376,14,multiple_choice,main,,How far back must you stop?,20 metres|5 metres|2 metres,0,,,Stop for school buses at least 20 metres back when red lights flash. 5 metres and 2 metres are too close to the bus.
+376,14,multiple_choice,main,,How far back must you stop?,20 metres|5 metres|2 metres,0,,,Flashing red school bus lights mean stop in both directions unless a median separates traffic. Stop for school buses at least 20 metres back. 5 metres and 2 metres are too close to the bus.
 377,14,true_false,exercise,376,"With a median, traffic behind the bus stops.",,true,,,True. Traffic behind the bus must always stop.
 378,14,select_blank,exercise,376,Stop at least ___ metres from the bus.,2|20|50,1,,,Stop at least 20 metres back.
 379,14,true_false,exercise,376,Only vehicles behind the bus ever stop.,,false,,,"False. Without a median, traffic in both directions stops."
@@ -390,7 +390,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 389,14,multiple_choice,exercise,384,What do sirens mean?,Speed up|Pull over|Honk,1,,,Pull over and stop. Speed up and honk are wrong when sirens sound.
 390,14,true_false,exercise,384,You may ignore emergency vehicles.,,false,,,False. Failing to pull over is an offence.
 391,14,true_false,preview,392,Trucks have a big blind spot.,,true,,,True. They also swing wide on turns.
-392,14,multiple_choice,main,,Why avoid tailgating trucks?,Slow speed|Noise|Blind spot,2,,,Truck blind spot is big; streetcar stopping rules say stay 2 m behind rear doors. Slow speed and noise are wrong.
+392,14,multiple_choice,main,,Why avoid tailgating trucks?,Slow speed|Noise|Blind spot,2,,,"A truck's blind spot is big, and trucks also swing wide on turns, so avoid tailgating them. Streetcar stopping rules: stay 2 m behind the rear doors. Slow speed and noise are wrong."
 393,14,true_false,exercise,392,Truck drivers can't see you in their blind spot.,,true,,,"True. If you can't see their face in the mirror, they can't see you."
 394,14,select_blank,exercise,392,Trucks swing ___ on turns.,wide|tight|fast,0,,,Trucks make wide turns.
 395,14,multiple_choice,exercise,392,How far behind streetcar doors?,20 metres|2 metres|0 metres,1,,,Stay at least two metres behind the rear doors.
@@ -415,7 +415,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 414,15,select_blank,exercise,409,A ___ has no lights or stop signs.,street|lane|freeway,2,,,That describes a freeway.
 415,15,multiple_choice,exercise,409,Before merging you should ___.,Signal|Brake hard|Reverse,0,,,Signal and check for a gap. Brake hard and reverse are unsafe on a ramp.
 416,15,true_false,preview,417,"Slow down on the exit ramp, not on the freeway.",,true,,,True. Use the deceleration lane.
-417,15,multiple_choice,main,,Where do you slow to exit?,Left lane|Deceleration lane|Shoulder,1,,,"Lane discipline: stay right. Signal, enter the deceleration lane, slow to ramp speed. Left lane and shoulder are wrong."
+417,15,multiple_choice,main,,Where do you slow to exit?,Left lane|Deceleration lane|Shoulder,1,,,"Lane discipline: on a freeway, keep right. Slow down on the exit ramp, not on the freeway: signal, enter the deceleration lane, and slow to ramp speed. Left lane and shoulder are wrong."
 418,15,true_false,exercise,417,"If you miss your exit, reverse.",,false,,,False. Take the next exit; never reverse.
 419,15,select_blank,exercise,417,Missed an exit? Take the ___ one.,last|same|next,2,,,Take the next exit.
 420,15,true_false,exercise,417,Stay in the right lane unless passing.,,true,,,True. This is lane discipline.
@@ -429,7 +429,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 428,15,multiple_choice,exercise,425,Where is a community safety zone?,A freeway|In garages|Near schools,2,,,Often near schools. A freeway and garages are not a typical community safety zone.
 429,15,true_false,exercise,425,A community safety zone protects people.,,true,,,True. Doubled fines encourage safer driving.
 430,15,true_false,preview,431,Never race a train to a crossing.,,true,,,True. Wait until the gates rise.
-431,15,multiple_choice,main,,How far from the rail must you stop?,5 metres|1 metre|20 metres,0,,,"Stop before the crossing, at least five metres from the nearest rail or gate. One metre is too close; twenty metres is too far."
+431,15,multiple_choice,main,,How far from the rail must you stop?,5 metres|1 metre|20 metres,0,,,"Never race a train to a crossing: wait until the gates rise. Stop before the crossing, at least five metres from the nearest rail or gate. One metre is too close; twenty metres is too far."
 432,15,true_false,exercise,431,You may drive around a lowered gate.,,false,,,False. Never drive around a gate.
 433,15,select_blank,exercise,431,Stop ___ metres from the nearest rail.,1|5|15,1,,,Stop at least five metres from the rail or gate.
 434,15,multiple_choice,exercise,431,Gates are down. You should ___.,Drive around|Race|Wait,2,,,Wait until the gates rise. Drive around and race are never allowed.
@@ -457,9 +457,9 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 456,16,multiple_choice,exercise,453,A skid is a loss of ___.,grip|fuel|power,0,,,A skid is a loss of tire grip. Fuel and power are not what is lost.
 457,16,true_false,exercise,453,Easing off the pedals helps in a skid.,,true,,,True. Then steer where you want to go.
 458,16,true_false,preview,459,Stay at the scene of a collision.,,true,,,True. Leaving is an offence.
-459,16,select_blank,main,,Call police if someone is ___.,hurt|angry|parked,0,,,"Stop at the scene and exchange information. Police are also needed for damage over $5,000. Angry and parked are not reasons."
+459,16,select_blank,main,,Call police if someone is ___.,hurt|angry|parked,0,,,"Stay at the scene of a collision; leaving is an offence. Stop, exchange information, and call police if someone is hurt or damage is $2,000 or more. Contact your insurer as soon as possible. Angry and parked are not reasons."
 460,16,true_false,exercise,459,You may leave a collision scene quickly.,,false,,,False. You must stay at the scene.
-461,16,select_blank,exercise,459,Call police if damage tops $___.,"500|50|5,000",2,,,"Call police when damage tops $5,000 or someone is hurt."
+461,16,select_blank,exercise,459,Call police if damage tops $___.,"500|2,000|5,000",1,,,"Call police when damage is $2,000 or more, or someone is hurt."
 462,16,multiple_choice,exercise,459,What must you exchange?,Information|Keys|Cash,0,,,Exchange information with the other driver. Keys and cash are not exchanged.
 463,16,true_false,exercise,459,Drivers must stay at the scene.,,true,,,True. Stay or return immediately.
 464,16,select_blank,exercise,459,Exchange ___ with the other driver.,jackets|information|gifts,1,,,Exchange your details.
@@ -488,13 +488,13 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 487,17,multiple_choice,exercise,484,Which is illegal while driving?,Singing|Humming|Texting,2,,,Texting on a hand-held device is illegal. Singing and humming are not covered by the ban.
 488,17,true_false,exercise,484,Texting while driving is illegal.,,true,,,True. It is distracted driving.
 489,17,true_false,preview,490,Drowsy driving is dangerous.,,true,,,True. Fatigue can make you fall asleep.
-490,17,multiple_choice,main,,What should you do when tired?,Rest|Open window|Drive faster,0,,,Take a break: an open window and driving faster do not fix tiredness. Risk peaks 2 to 6 a.m. and 2 to 4 p.m.
+490,17,multiple_choice,main,,What should you do when tired?,Rest|Open window|Drive faster,0,,,Drowsy driving is dangerous: fatigue can make you fall asleep. Take a break; an open window and driving faster do not fix tiredness. Risk peaks 2 to 6 a.m. and 2 to 4 p.m.
 491,17,true_false,exercise,490,Fatigue can make you fall asleep.,,true,,,True. Do not drive when fatigued.
 492,17,select_blank,exercise,490,Take a ___ when tired.,risk|break|toll,1,,,Take a break or stop driving.
 493,17,multiple_choice,exercise,490,Risk is highest 2 to 6 a.m. and ___.,10-12 a.m.|8-9 p.m.|2-4 p.m.,2,,,Risk peaks 2 to 6 a.m. and 2 to 4 p.m. Options 10-12 a.m. and 8-9 p.m. are not listed peak windows.
 494,17,true_false,exercise,490,Drive on when sleepy.,,false,,,False. Stop and take a break.
 495,18,true_false,preview,496,Traffic convictions add demerit points.,,true,,,True. Points stay on your record.
-496,18,multiple_choice,main,,How long do points stay on record?,Two years|One year|Five years,0,,,"Points stay on your record for two years. One year is too short, and five years is too long. Speeding adds 3 to 6 points."
+496,18,multiple_choice,main,,How long do points stay on record?,Two years|One year|Five years,0,,,"Traffic convictions add demerit points, and points stay on your record for two years. One year is too short, and five years is too long. Speeding adds 3 to 6 points."
 497,18,select_blank,exercise,496,Points stay on your record for ___ years.,one|two|five,1,,,They stay for two years.
 498,18,true_false,exercise,496,Speeding adds points.,,true,,,True. Speeding adds 3 to 6 points.
 499,18,multiple_choice,exercise,496,How many points can speeding add?,10|None|3-6,2,,,Speeding adds three to six points.
@@ -502,7 +502,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 501,18,select_blank,exercise,496,___ points are added for convictions.,Demerit|Bonus|Safety,0,,,They are called demerit points.
 502,18,multiple_choice,exercise,496,Points go on your ___.,Passport|Driving record|Bank,1,,,They go on your driving record. A passport and a bank account do not hold demerit points.
 503,18,true_false,preview,504,Novice drivers face suspension at nine points.,,true,,,True. Full licence holders have a higher limit.
-504,18,multiple_choice,main,,Novice suspension: how many points?,15|6|9,2,,,Convictions at G1 and G2 bring warning letters at 2 and 6 points and a 60-day suspension at 9 or more.
+504,18,multiple_choice,main,,Novice suspension: how many points?,15|6|9,2,,,Novice driver suspension: convictions at G1 and G2 bring warning letters at 2 and 6 points and a 60-day suspension at 9 or more demerit points. Breaking novice conditions can also bring a suspension. Full licence holders have a higher limit.
 505,18,select_blank,exercise,504,A novice faces a ___-day suspension at 9 points.,60|30|90,0,,,The suspension is 60 days.
 506,18,true_false,exercise,504,Novice drivers get a letter at 2 points.,,true,,,True. A warning letter comes at 2 points.
 507,18,multiple_choice,exercise,504,Who is suspended at 9 points?,Seniors|Novice drivers|Passengers,1,,,Novice drivers (G1 and G2). Seniors and passengers are not subject to the novice 9-point suspension.
@@ -516,7 +516,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 515,18,multiple_choice,exercise,512,Which can suspend your licence?,Stunt driving|Signalling|Parking,0,,,Stunt driving can. Signalling and parking do not suspend a licence on their own.
 516,18,true_false,exercise,512,Cutting off a car on purpose is fine.,,false,,,False. It counts as stunt driving.
 517,19,true_false,preview,518,Replace tires when tread is under 1.5 millimetres.,,true,,,True. Check brakes and lights too.
-518,19,multiple_choice,main,,Replace tires below what tread depth?,5 mm|1.5 mm|10 mm,1,,,"Replace tires when tread is under 1.5 mm. Listen for squeaking or grinding when braking, and replace burned-out lights immediately."
+518,19,multiple_choice,main,,Replace tires below what tread depth?,5 mm|1.5 mm|10 mm,1,,,"Replace tires when tread is under 1.5 mm, or when cords are exposed. Check brakes and lights too: listen for squeaking or grinding when braking, and replace burned-out lights immediately."
 519,19,select_blank,exercise,518,Replace tires when tread is under ___ mm.,5|10|1.5,2,,,The limit is 1.5 millimetres.
 520,19,true_false,exercise,518,Grinding when braking is a warning sign.,,true,,,True. Have your brakes checked.
 521,19,multiple_choice,exercise,518,Burned-out lights should be ___.,Replaced|Ignored|Painted,0,,,"Replace them immediately. Ignored lights are unsafe, and painted lights do not work."
@@ -524,7 +524,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 523,19,select_blank,exercise,518,Squeaking or ___ when braking needs attention.,humming|grinding|singing,1,,,Squeaking or grinding means brakes need attention.
 524,19,multiple_choice,exercise,518,Which tires need replacing?,Clean tires|New tires|Exposed cords,2,,,Tires with exposed cords must be replaced.
 525,19,true_false,preview,526,Every registered vehicle must be insured.,,true,,,True. Insurance is compulsory.
-526,19,multiple_choice,main,,What must every registered vehicle have?,Insurance|A radio|Winter tires,0,,,"Every registered vehicle must be insured, with a vehicle permit and licence plates. A radio and winter tires are not required."
+526,19,multiple_choice,main,,What must every registered vehicle have?,Insurance|A radio|Winter tires,0,,,"Every registered vehicle must be insured (compulsory insurance). It also needs a vehicle permit and licence plates, which stay with the owner, not the vehicle. A radio and winter tires are not required."
 527,19,true_false,exercise,526,Plates stay with the vehicle when sold.,,false,,,False. Plates stay with the owner.
 528,19,select_blank,exercise,526,Plates belong to the ___.,vehicle|owner|dealer,1,,,Plates stay with the owner.
 529,19,multiple_choice,exercise,526,Insurance in Ontario is ___.,Optional|Seasonal|Compulsory,2,,,It is compulsory. Optional and seasonal are wrong: every registered vehicle must be insured all year.
@@ -538,13 +538,13 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 537,19,multiple_choice,exercise,534,Who may ride in a towed trailer?,Children|No one|Pets,1,,,Never carry people in a trailer. Children and pets are not allowed either.
 538,19,true_false,exercise,534,People may ride in a towed trailer.,,false,,,False. Never carry people in a trailer.
 539,20,true_false,preview,540,The G1 road test checks basic driving skills.,,true,,,True. Passing it moves you to G2.
-540,20,multiple_choice,main,,What does the G1 road test check?,Racing|Parking only|Basic skills,2,,,"The G1 road test checks basic skills: starting, stopping, turning and spotting hazards. Racing and parking only are not tested."
+540,20,multiple_choice,main,,What does the G1 road test check?,Racing|Parking only|Basic skills,2,,,"The G1 road test checks basic driving skills: starting, stopping, turning and spotting hazards. Passing it moves you to G2. Racing and parking only are not tested."
 541,20,true_false,exercise,540,The G1 road test leads to G2.,,true,,,True. Passing it moves you to G2.
 542,20,select_blank,exercise,540,The G1 road test checks ___ driving skills.,basic|advanced|racing,0,,,It checks basic skills.
 543,20,multiple_choice,exercise,540,Which skill is tested?,Typing|Turning|Cooking,1,,,Turning is one of the basic skills. Typing and cooking are not part of driving.
 544,20,true_false,exercise,540,The G1 test includes spotting hazards.,,true,,,True. Recognizing hazards is checked.
 545,20,true_false,preview,546,The G2 road test includes a highway driving component.,,true,,,True. It includes highway driving.
-546,20,multiple_choice,main,,What does the G2 test add?,Typing|Biking|Highway driving,2,,,Typing and biking are not on the test. The G2 test adds highway driving; declare 80+ km/h experience from the last three months.
+546,20,multiple_choice,main,,What does the G2 test add?,Typing|Biking|Highway driving,2,,,The G2 road test adds highway driving; declare 80+ km/h experience from the last three months. Typing and biking are not on the test.
 547,20,select_blank,exercise,546,The G2 test includes ___ driving.,highway|off-road|racing,0,,,It includes highway driving.
 548,20,true_false,exercise,546,G2 needs a highway experience declaration.,,true,,,True. You declare recent highway driving.
 549,20,multiple_choice,exercise,546,How recent must highway experience be?,One year|Three months|One week,1,,,Within the last three months. One year and one week are not the window.
@@ -567,7 +567,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 566,2,multiple_choice,exam,,The G1 knowledge test has how many questions?,40|20|60,0,,,Twenty on road signs and twenty on rules of the road.
 567,2,multiple_choice,exam,,"After failing, wait at least:",30 days|10 days|1 day,1,,,"After failing, wait 10 days before retaking. 30 days is too long, and 1 day is too soon."
 568,2,true_false,exam,,Only one road test is needed in total.,,false,,,There are two: one to leave G1 and one to leave G2.
-569,3,multiple_choice,exam,,A stop sign is an:,Octagon|Triangle|Diamond,0,,,"Yield is a triangle. A diamond is the warning-sign shape, and a triangle is yield."
+569,3,multiple_choice,exam,,A stop sign has which shape?,Octagon|Triangle|Diamond,0,,,"A stop sign is an octagon. A diamond is the warning-sign shape, and a triangle is yield."
 570,3,multiple_choice,exam,,Warning signs are shaped like:,Octagons|Diamonds|Circles,1,,,"They are yellow with black symbols. Octagons are stop signs, and circles are not warning shapes."
 571,3,multiple_choice,exam,,Which colour marks temporary hazards?,Green|Blue|Orange,2,,,Orange signs mean construction. Green is for guide signs and blue is not used for temporary hazards.
 572,4,multiple_choice,exam,,At a stop sign you must stop:,Completely|Briefly|Never,0,,,"Stop at the line, then go when safe. Briefly and never are wrong: a stop sign needs a full stop."
@@ -605,7 +605,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 604,15,multiple_choice,exam,,Stop how far from a railway crossing?,1 metre|20 metres|5 metres,2,,,Never race a train. One metre is too close and twenty metres is too far.
 605,16,multiple_choice,exam,,"Within 150 metres of oncoming traffic, use:",Low beams|High beams|Fog lamps,0,,,"Switch high beams to low. High beams glare at oncoming drivers, and fog lamps are for fog."
 606,16,multiple_choice,exam,,"In a skid, steer where you want to:",Stop|Go|Avoid,1,,,Ease off the pedals first. Stop and avoid are not the answer; steer where you want to go.
-607,16,multiple_choice,exam,,Call police if damage tops:,"$500|$50,000|$5,000",2,,,Or if anyone is hurt.
+607,16,multiple_choice,exam,,Call police if damage tops:,"$500|$50,000|$2,000",2,,,Or if anyone is hurt.
 608,17,true_false,exam,,Using a hand-held phone while driving is banned.,,true,,,The ban covers phones and similar devices.
 609,17,multiple_choice,exam,,Novice drivers must have what blood alcohol?,0.05|Zero|0.02,1,,,This applies at G1 and G2.
 610,18,multiple_choice,exam,,Demerit points stay on your record for:,Six months|Ten years|Two years,2,,,They are added for certain convictions. Six months and ten years are not the retention period.

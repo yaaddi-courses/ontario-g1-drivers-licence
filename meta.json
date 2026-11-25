@@ -4,7 +4,7 @@
   "description": "Get ready for the Ontario G1 knowledge test and the road ahead: licensing steps, traffic signs, lights and markings, rules of the road, safe and legal driving, and what the road tests check.",
   "image": "cover.png",
   "file": "ontario-g1-drivers-licence.zip",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "tags": [
     "canada",
     "ontario",
@@ -34,6 +34,11 @@
       "version": "1.1.0",
       "date": "2026-11-16",
       "notes": "Haiku review fixes: checked facts against the Ontario Driver's Handbook (stunt driving, regulatory signs, police-report rule, tied four-way stops), clearer wording, and an explanation for every wrong answer."
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-11-24",
+      "notes": "Full review: clearer explanations, corrected the police-report damage threshold to 2,000 dollars, and unambiguous brake and hand-position questions."
     }
   ],
   "toc": [
