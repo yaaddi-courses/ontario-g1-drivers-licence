@@ -4,7 +4,7 @@
   "description": "Get ready for the Ontario G1 knowledge test and the road ahead: licensing steps, traffic signs, lights and markings, rules of the road, safe and legal driving, and what the road tests check.",
   "image": "cover.png",
   "file": "ontario-g1-drivers-licence.zip",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "tags": [
     "canada",
     "ontario",
@@ -39,6 +39,11 @@
       "version": "1.1.1",
       "date": "2026-11-24",
       "notes": "Full review: clearer explanations, corrected the police-report damage threshold to 2,000 dollars, and unambiguous brake and hand-position questions."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-25",
+      "notes": "Updated rules including the $5,000 collision reporting limit, new lessons on cannabis and novice driver penalties, many fixes and new pictures."
     }
   ],
   "toc": [

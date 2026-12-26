@@ -6,8 +6,8 @@ Part of the [Yaaddi](https://github.com/yaaddi-courses) course catalog: a spaced
 
 ## Sources and accuracy
 
-- Rules, distances, speeds and penalties come from the Official MTO Driver's Handbook on ontario.ca (checked 2026-10-02).
-- The format of the G1 knowledge test (40 questions, 20 on signs and 20 on rules, 16 correct in each section) is taken from secondary sources because the official site could not be read; check DriveTest or ServiceOntario for the current format and fees.
+- Rules, distances, speeds and penalties come from the Official MTO Driver's Handbook on ontario.ca (checked 2026-12-25).
+- DriveTest states that the knowledge test covers signs and rules of the road and needs a total score of at least 80%. Check DriveTest for the current format and fees.
 - Road sign images are Ontario Traffic Manual designs from Wikimedia Commons (public domain); traffic light, pedestrian signal and pavement marking diagrams are original drawings. See `ATTRIBUTIONS.md`.
 - Ontario only. Other provinces use different rules and tests. This course is study help, not an official test.
 

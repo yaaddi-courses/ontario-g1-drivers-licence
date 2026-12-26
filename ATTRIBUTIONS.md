@@ -54,3 +54,11 @@ Road sign images are Ontario Traffic Manual designs from the Ministry of Transpo
 The images in `source/images/diagrams/` (traffic lights, pedestrian signals and pavement markings) are original artwork drawn for this course with Python and Pillow (`make_diagrams.py` in the authoring folder). They show the standard layouts described in the Official MTO Driver's Handbook and carry no third-party copyright.
 
 Deck covers and the course cover were generated locally with FLUX.1-schnell from original prompts; no third-party artwork.
+
+## Edited sign images (2026-12-25)
+
+Same Commons artwork and licence as the rows above, edited with Pillow:
+- `signs/workers.png` (TC-2A): the source rendering clipped the diamond's tips against black corners; the orange diamond and border were redrawn around the original worker symbol.
+- `signs/narrowbridge_noplate.png` (Wa-24) and `signs/flaggerauto_noplate.png` (TC-23A): the sign without its word tab, so the picture does not show the answer.
+
+`diagrams/mark_pedxover.png` was redrawn so the X marks sit in the approaching lanes.

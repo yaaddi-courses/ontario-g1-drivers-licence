@@ -1,6 +1,6 @@
 # How graduated licensing works in Ontario
 
-**Covers:** Graduated licensing, G1, G2, Beginner driver education, BDE
+**Covers:** Graduated licensing, G1, G2, Accompanying driver, Class G, Beginner driver education, BDE
 
 ## Why new drivers get a ladder {#overview}
 New drivers are the group most likely to crash, mostly because they have little experience judging speed, gaps and hazards. Ontario does not respond by blocking them from driving. Instead, it lets them build experience in steps, with strict limits at the start that ease as they prove themselves.
@@ -27,6 +27,12 @@ G1 is meant for learning, so the rules assume someone experienced is sitting nex
 You reach G2 by passing a road test at the end of G1. At this level you may drive alone, but you are still a novice.
 
 The rules are fewer, not gone. Your blood alcohol must still be zero. If you are 19 or under, limits on passengers apply late at night, from midnight to 5 a.m. After a period at G2, you take a second road test to earn the full G licence. Check the Ministry of Transportation website for the current passenger numbers, because they can change.
+
+## Accompanying driver {#accompanying-driver}
+The accompanying driver sits in the front seat beside a G1 driver. That person needs a valid Class G or higher licence, at least four years of experience and a blood alcohol level under 0.05.
+
+## Class G {#class-g}
+Class G is the full licence for cars, vans and small trucks. You earn it by passing the second road test.
 
 ## Beginner driver education {#beginner-driver-education}
 Is there a way to move up the ladder sooner? Yes. Beginner driver education is an approved course of at least 40 hours, usually with a driving school. It covers classroom lessons and in-car practice with an instructor.

@@ -17,7 +17,7 @@ If you are already sliding, stay calm and do things gently:
 1. Take your foot off the accelerator.
 2. Look where you want the car to go, not at the hazard. Your hands tend to follow your eyes.
 3. Steer smoothly in that direction. If the back is sliding to the right, steer gently to the right.
-4. If you have anti-lock brakes and need to brake, press firmly and hold. Without them, pump the brake lightly.
+4. If you have anti-lock brakes and need to brake, press firmly and hold. Without them, brake just short of locking the wheels, and do not pump.
 5. Do not slam the brakes or jerk the wheel. Doing so makes the skid worse.
 
 When the tires grip again, the car can snap back quickly, so be ready to straighten the wheel.

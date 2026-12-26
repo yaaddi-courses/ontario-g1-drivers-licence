@@ -6,7 +6,7 @@
 Some people on the road are far more exposed than you are, sitting inside a car: a tow truck operator on the shoulder, a paramedic helping a patient, a child walking to school. Ontario has two rules that give them extra space and set higher penalties for drivers who ignore them. Let's look at each one.
 
 ## Move over law {#move-over-law}
-The move over law applies when you approach a stopped emergency vehicle, tow truck or maintenance vehicle with its lights flashing. You must slow down and, if there is more than one lane going your way and it is safe, move into the next lane to leave a gap.
+The move over law applies when you approach a stopped emergency vehicle or tow truck with its lights flashing. From January 1, 2027, it also covers stopped highway maintenance, utility, waste collection and roadside assistance vehicles with flashing amber lights. You must slow down and, if there is more than one lane going your way and it is safe, move into the next lane to leave a gap.
 
 What if you cannot move over, because the other lane is full or there is only one lane? Then slow down and be ready to stop. Do not speed up past the vehicle. The reason is this: a worker standing beside a truck on the shoulder is only a metre or two from traffic, and a vehicle passing at highway speed can be fatal. Fines are high, and the rule exists to give workers room.
 
@@ -32,7 +32,7 @@ A common slip is assuming the law covers only police cars and ambulances. It cov
 A second slip is treating the zone's lower limit as optional when you cannot see anyone around.
 
 ## Key points {#key-points}
-- Slow down and move over a lane for stopped emergency, tow and maintenance vehicles with flashing lights, when it is safe.
+- Slow down and move over for stopped emergency vehicles and tow trucks, and from 2027 work vehicles with amber lights.
 - If you cannot move over, slow down and be prepared to stop.
 - A community safety zone is marked by signs, and fines for traffic offences inside it are doubled.
 - Both rules protect people who are exposed to traffic, so give them space.
