@@ -10,7 +10,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 9,1,multiple_choice,exercise,2,Why is it called graduated?,Costs less|Is optional|Rules ease,2,,,"Rules ease as you move up each step. Costs less is not the reason, and the licence is compulsory, not optional."
 10,1,true_false,exercise,2,A new driver gets full privileges at once.,,false,,,False. Privileges are earned step by step.
 11,1,true_false,preview,12,A G1 driver must have an accompanying driver.,,true,,,True. G1 drivers may not drive alone.
-12,1,multiple_choice,main,,Who must sit beside a G1 driver?,Experienced driver|Any adult|A child,0,,,"G1 needs an accompanying driver, zero blood alcohol, and time and highway limits. Any adult or a child will not do."
+12,1,multiple_choice,main,,Who must sit beside a G1 learner?,Experienced driver|Any adult|G2 holder,0,,,"G1 needs an accompanying experienced driver, zero blood alcohol, and time and highway limits. Any adult or G2 holder will not do."
 13,1,select_blank,exercise,12,A G1 driver's blood alcohol must be ___.,0.05|zero|0.08,1,,,G1 drivers must have zero blood alcohol.
 14,1,true_false,exercise,12,G1 drivers may drive alone.,,false,,,False. An accompanying driver must sit in the front seat.
 15,1,multiple_choice,exercise,12,Which time limits apply to G1 drivers?,Noon-1 p.m.|6-8 p.m.|Midnight-5 a.m.,2,,,"G1 drivers must not drive between midnight and 5 a.m. Noon-1 p.m. and 6-8 p.m. are allowed, with an accompanying driver on board."
@@ -238,7 +238,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 237,8,true_false,exercise,236,Stop beyond the stop line.,,false,diagrams/mark_stop_line.png,,"False. Stop before the line, not over it."
 238,8,select_blank,exercise,236,A crosswalk is two parallel ___ lines.,yellow|red|white,2,diagrams/mark_crosswalk.png,,Two parallel white lines mark a crosswalk.
 239,8,multiple_choice,exercise,236,What does this marking show?,Crosswalk|Bike lane|Parking,0,diagrams/mark_crosswalk.png,,Two parallel white lines mark a crosswalk. Bike lane and parking are marked differently.
-240,8,multiple_choice,exercise,236,What marks a pedestrian crossover?,Red lines|X marks|Arrows,1,diagrams/mark_pedxover.png,,Double white lines with an X in each approaching lane mark a crossover. Red lines and arrows are not crossover markings.
+240,8,multiple_choice,exercise,236,Which pavement sign shows a pedestrian crossover?,Red lines|X marks|Arrows,1,diagrams/mark_pedxover.png,,Double white lines with an X in each approaching lane mark a crossover. Red lines and arrows are not crossover markings.
 241,8,true_false,exercise,236,You must yield at a pedestrian crossover.,,true,diagrams/mark_pedxover.png,,True. Stop and let pedestrians cross.
 242,8,multiple_choice,exercise,236,Which is the stop line?,Double yellow|Dashed white|Single white,2,diagrams/mark_stop_line.png,,"A single solid white line across your lane. Double yellow is a centre line, and dashed white lines separate lanes."
 243,8,true_false,preview,244,Arrows on the road tell you where to go.,,true,,,True. They show the lane direction.
@@ -289,7 +289,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 288,10,select_blank,main,,___ time is how long you take to respond.,Parking|Braking|Reaction,2,,,Reaction time: you respond while the car moves. Parking isn't it; braking adds to stopping distance.
 289,10,true_false,exercise,288,Stopping distance includes distance during reaction time.,,true,,,True. The car keeps moving while you react.
 290,10,select_blank,exercise,288,Your car keeps moving during ___ time.,reaction|parking|idle,0,,,The car travels during your reaction time.
-291,10,multiple_choice,exercise,288,What is the total distance until you stop?,Reaction time|Stopping distance|Following gap,1,,,"Stopping distance is the total until you stop. Reaction time is only the delay, and following gap is the space behind the car ahead."
+291,10,multiple_choice,exercise,288,Total space needed until your vehicle stops?,Reaction time|Stopping distance|Following gap,1,,,"Stopping distance is the total until you stop. Reaction time is only the delay, and following gap is the space behind the car ahead."
 292,10,true_false,exercise,288,Reaction time ends when the car stops.,,false,,,False. Reaction time ends when you respond to the hazard.
 293,11,true_false,preview,294,Right of way means who goes first.,,true,,,True. Yielding means letting others go first.
 294,11,multiple_choice,main,,What does yield mean?,Speed up|Honk|Give way,2,,,Right of way is who goes first; yield means give way. Speed up and honk do not.
@@ -336,12 +336,12 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 335,12,multiple_choice,exercise,332,When should you signal?,Well before|At turning|Afterward,0,,,"Signal well before you turn. Signalling at the turning point is too late, and afterward is wrong."
 336,12,true_false,exercise,332,A right turn ends in the right-hand lane.,,true,,,"True. Complete the turn into the right-hand lane of the road you turn onto, once it is clear."
 337,12,select_blank,exercise,332,Look behind: do your ___ check.,tire|shoulder|oil,1,,,A shoulder check checks your blind areas.
-338,12,multiple_choice,exercise,332,"Turning right on a one-way street, which lane?",Left lane|Centre lane|Right lane,2,,,"Use the right lane for a right turn. The left lane is for left turns, and the centre lane is not for turning right."
+338,12,multiple_choice,exercise,332,Enter which lane when turning right?,Nearest lane|Middle lane|Farthest lane,0,,,"Turn right into the nearest right-hand lane, not the middle or farthest lane."
 339,12,true_false,preview,340,Mirrors do not show your blind spot.,,true,,,True. Look over your shoulder.
 340,12,multiple_choice,main,,What is a blind spot?,Unseen area|Dirty mirror|Dark road,0,,,A blind spot is the area beside and behind your vehicle that mirrors miss. Check before changing lanes; dirty mirror and dark road are wrong.
 341,12,true_false,exercise,340,Mirrors show your whole blind spot.,,false,,,False. Mirrors miss it; do a shoulder check.
 342,12,select_blank,exercise,340,Check your blind spot before changing ___.,radio|lanes|gears,1,,,Check it before every lane change.
-343,12,multiple_choice,exercise,340,How do you check a blind spot?,Honk|Brake|Shoulder check,2,,,Look over your shoulder. Honk and brake do not show a blind spot.
+343,12,multiple_choice,exercise,340,How do you inspect a blind spot?,Side mirror|Rearview mirror|Shoulder check,2,,,Do a shoulder check over your shoulder. Side mirror and rearview mirror still leave a blind spot.
 344,12,true_false,exercise,340,Lane changes need a blind spot check.,,true,,,True. Always check before changing lanes.
 345,12,true_false,preview,346,Pass on the left when it is safe.,,true,,,True. A solid line on your side means passing is unsafe.
 346,12,multiple_choice,main,,Where do you normally pass?,Left side|Right side|Shoulder,0,,,Pass on the left; a solid line means no passing. Return to your lane once you see the car's front. Right and shoulder are wrong.
@@ -633,11 +633,11 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 632,11,true_false,preview,633,Stop at the stop line if marked.,,true,,,"True. Otherwise the crosswalk, then the sidewalk edge."
 633,11,multiple_choice,main,,No stop line. Where do you stop?,Crosswalk|Intersection|Past sidewalk,0,,,"At the crosswalk, marked or not; never inside the intersection or past the sidewalk."
 634,11,multiple_choice,exercise,633,No line or crosswalk. Stop at the:,Intersection centre|Sidewalk edge|Nearest car,1,,,"The sidewalk edge, not the Intersection centre or Nearest car."
-635,11,true_false,exercise,633,You may turn left on red between one-way roads.,,true,,,"True, after a full stop, unless a sign forbids it."
+635,11,true_false,exercise,633,"One-way to one-way: stop, then turn left on red.",,true,,,"True, after a full stop, unless a sign forbids it."
 636,12,true_false,preview,637,Yield when leaving a private road.,,true,,,True. Yield to vehicles and pedestrians.
 637,12,multiple_choice,main,,"Leaving a driveway, who goes first?",You|Larger vehicle|Road traffic,2,,,"Road traffic goes first, not You or a Larger vehicle. Private road users yield."
 638,12,multiple_choice,exercise,637,A road vehicle is passing you. You should:,Move right|Speed up|Move left,0,,,Move right and let them pass. Speed up or Move left is unsafe.
-639,12,select_blank,exercise,637,A U-turn needs ___ m of clear view.,50|150|500,1,,,Never U-turn unless you see 150 metres both ways.
+639,12,select_blank,exercise,637,A road U-turn needs ___ m of clear view.,50|150|500,1,,,Never U-turn unless you see 150 metres both ways.
 640,13,true_false,preview,641,Parking near intersections is restricted.,,true,,,True. Distances depend on traffic lights.
 641,13,multiple_choice,main,,Minimum parking distance from a signalled intersection?,5 metres|15 metres|25 metres,1,,,"15 metres with traffic lights, 9 without. 5 is too close; 25 is more than required."
 642,13,select_blank,exercise,641,Unsignalled intersection: park at least ___ m away.,3|9|20,1,,,Nine metres from an intersection without lights.
