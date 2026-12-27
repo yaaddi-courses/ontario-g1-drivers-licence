@@ -4,7 +4,7 @@
   "description": "Get ready for the Ontario G1 knowledge test and the road ahead: licensing steps, traffic signs, lights and markings, rules of the road, safe and legal driving, and what the road tests check.",
   "image": "cover.png",
   "file": "ontario-g1-drivers-licence.zip",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "tags": [
     "canada",
     "ontario",
@@ -49,6 +49,11 @@
       "version": "1.2.1",
       "date": "2026-12-26",
       "notes": "Reworded turn and blind-spot questions to remove answer hints."
+    },
+    {
+      "version": "1.2.2",
+      "date": "2026-12-27",
+      "notes": "Sharper road sign and diagram pictures."
     }
   ],
   "toc": [

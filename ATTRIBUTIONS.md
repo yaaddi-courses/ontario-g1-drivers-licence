@@ -1,6 +1,6 @@
 # Image attributions
 
-Road sign images are Ontario Traffic Manual designs from the Ministry of Transportation of Ontario, redrawn as SVG on Wikimedia Commons. Each file page carries the public-domain template for simple geometry that is ineligible for copyright. Downloaded 2026-10-02 via Special:FilePath; resized onto a 256x256 white canvas.
+Road sign images are Ontario Traffic Manual designs from the Ministry of Transportation of Ontario, redrawn as SVG on Wikimedia Commons. Each file page carries the public-domain template for simple geometry that is ineligible for copyright. Downloaded 2026-10-02 via Special:FilePath; resized onto a 512x512 white canvas (re-rendered 2026-12-27; TC-2A is still the earlier 256 px copy).
 
 | file | Commons source | licence |
 |---|---|---|
